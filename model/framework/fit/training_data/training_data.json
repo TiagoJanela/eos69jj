@@ -28,7 +28,7 @@
       "data_license": "MIT",
       "data_license_source": "https://github.com/jackievaleri/ngonorrhoeae_abx_ml_discovery",
       "data_license_basis": "repo-license",
-      "evidence": "The settings saved in the five checkpoints name data/FULL_10_26_2022.csv, a scaffold-balanced 80/10/10 split, seeds 0 to 4 and 31,012 training rows. Repeating the five splits leaves 30 of the 38,765 molecules in no training part.",
+      "evidence": "The settings saved in the five checkpoints name data/FULL_10_26_2022.csv, a scaffold-balanced 80/10/10 split, seeds 0 to 4 and 31,012 training rows. Repeating the five splits leaves 30 of the 38,765 molecules in no training part. RDKit has to read all 38,765 molecules, as version 2024.03 does; 2024.09 rejects one, and the splits change a little.",
       "note": "Second of the authors' three rounds of data, the one that trained the shipped weights. The October file was the third round, with 95 more molecules (20 hits). The model also takes 200 RDKit descriptors as input, scaled with distributions fitted on 100,000 unreleased Novartis compounds (descriptastorus, see eos7w6n).",
       "confidence": "high"
     }
